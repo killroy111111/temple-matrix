@@ -1,0 +1,29 @@
+{
+ "name": "Temple Matrix",
+ "short_name": "Temple Matrix",
+ "description": "Temple Matrix",
+ "id": "./",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#8c3546",
+ "theme_color": "#b4532f",
+ "icons": [
+  {
+   "src": "icons/app-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/app-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/app-512-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

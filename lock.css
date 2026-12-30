@@ -1,0 +1,13 @@
+@font-face{font-family:Marcellus;font-display:swap;src:url(fonts/marcellus-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-display:swap;src:url(fonts/alegreya-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-weight:700;font-display:swap;src:url(fonts/alegreya-sans-latin-700-normal.woff2) format("woff2")}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html{background:#4c2752;min-height:100%}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:max(20px,env(safe-area-inset-top,0px)) 22px max(20px,env(safe-area-inset-bottom,0px));color:#fff;font:19px/1.4 "Alegreya Sans",Optima,sans-serif}
+body::before{content:"";position:fixed;inset:-80px 0;z-index:-1;background:radial-gradient(ellipse 90% 42% at 50% 34%,#ffc27a8c,#ff9d5c33 55%,#fff0 78%),linear-gradient(#b4532f,#8c3546 48%,#4c2752)}
+main{width:100%;max-width:350px;text-align:center}img{border-radius:33px;box-shadow:0 14px 36px #3a0f2473;display:block;margin:0 auto}
+h1{font:400 35px/1.15 Marcellus,Optima,serif;margin:20px 0 22px}input::placeholder{color:#8a6a62;opacity:1}
+.in{position:relative}input{width:100%;height:56px;padding:0 56px;text-align:center;font:19px "Alegreya Sans",Optima,sans-serif;color:#3a1220;background:#fffaf0;border:2px solid #fff;border-radius:28px;outline-offset:3px}
+#see{position:absolute;right:5px;top:5px;width:46px;height:46px;border:0;border-radius:50%;background:none;color:#8c3546;cursor:pointer}#see svg{width:25px;height:25px;display:block;margin:auto;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}#see[aria-pressed=true] .no{display:none}
+#go{width:100%;height:56px;margin-top:12px;border:0;border-radius:28px;font:700 20px "Alegreya Sans",Optima,sans-serif;color:#4a1723;background:linear-gradient(#fffaf0,#ffd79a);box-shadow:0 6px 18px #3a0f2459;cursor:pointer}#go:disabled{opacity:.6}#go:active{transform:scale(.98)}
+#say{min-height:54px;margin:14px 0 0}.bad input{border-color:#ffb3a0}.bad #say{font-weight:700}:focus-visible{outline:3px solid #ffd27a}
+@media(max-height:560px){img{width:88px;height:88px;border-radius:20px}h1{font-size:28px;margin:12px 0}#say{min-height:28px;margin-top:8px}}
