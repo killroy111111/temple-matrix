@@ -1,5 +1,5 @@
 // The door. The word is never stored or sent: it is worked into a key on this device, and that key opens the files.
-{const V='b25a2f23d1',ROOT=new URL('./',document.currentScript.src),$=i=>document.getElementById(i);
+{const V='2401a915aa',ROOT=new URL('./',document.currentScript.src),$=i=>document.getElementById(i);
 document.body.innerHTML=`<main><div id="gate"><img src="${ROOT}icons/door.webp" alt="Temple Matrix" width="350" height="350"></div><form id="f"><div class="in"><input id="w" type="password" placeholder="Keyword" aria-label="Keyword" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" maxlength="80"><button type="button" id="see" aria-pressed="false" aria-label="Show the keyword"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.500 12S6 5.500 12 5.500 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12Z"/><circle cx="12" cy="12" r="3"/><path class="no" d="M4 20 20 4"/></svg></button></div><button id="go">Enter</button><p id="say" role="status"></p></form></main>`;
 // The light on the door: every ray sways and brightens on its own, every stone glows in its own time, and now and then one twinkles
 {const box=document.getElementById('gate'),R=(a,b)=>a+Math.random()*(b-a),later=(f,s)=>setTimeout(f,s*1e3),still=matchMedia('(prefers-reduced-motion:reduce)');
